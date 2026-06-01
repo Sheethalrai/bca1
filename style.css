@@ -1,0 +1,395 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --primary:#0f4c81;
+    --secondary:#ffd369;
+    --light:#f9fbff;
+    --card:#ffffffcc;
+    --text:#243b53;
+    --gold:#ffcc4d;
+    --blue:#4da6ff;
+    --shadow:0 10px 30px rgba(0,0,0,0.12);
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:
+    radial-gradient(circle at top right,#fff7d6,transparent 30%),
+    radial-gradient(circle at bottom left,#cfe8ff,transparent 30%),
+    linear-gradient(135deg,#eef7ff,#fffaf0);
+    min-height:100vh;
+    overflow-x:hidden;
+    color:var(--text);
+    position:relative;
+}
+
+body::before{
+    content:"🦚 ✨ 🪷 ✨ 🦚";
+    position:fixed;
+    top:20px;
+    left:50%;
+    transform:translateX(-50%);
+    opacity:0.08;
+    font-size:60px;
+    pointer-events:none;
+    z-index:0;
+}
+
+.bg-blur{
+    position:fixed;
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    background:rgba(77,166,255,0.15);
+    filter:blur(100px);
+    top:-100px;
+    left:-100px;
+    z-index:-1;
+}
+
+.container{
+    width:92%;
+    max-width:1300px;
+    margin:auto;
+    padding-bottom:60px;
+}
+
+/* HERO */
+
+.hero{
+    padding:60px 20px;
+    text-align:center;
+    position:relative;
+}
+
+.hero-content{
+    background:rgba(255,255,255,0.5);
+    backdrop-filter:blur(20px);
+    border-radius:30px;
+    padding:40px;
+    box-shadow:var(--shadow);
+    animation:floatCard 4s ease-in-out infinite;
+}
+
+.hero h1{
+    font-size:2.6rem;
+    color:var(--primary);
+    margin-bottom:15px;
+}
+
+.hero-quote{
+    color:#555;
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.hero-subtext{
+    color:#666;
+    font-size:15px;
+}
+
+.progress-section{
+    margin-top:25px;
+}
+
+.progress-bar{
+    width:100%;
+    height:20px;
+    border-radius:30px;
+    background:#ddd;
+    overflow:hidden;
+    margin-top:10px;
+}
+
+.progress-fill{
+    width:0%;
+    height:100%;
+    border-radius:30px;
+    background:linear-gradient(90deg,#ffd369,#4da6ff);
+    transition:0.5s ease;
+}
+
+/* CARD */
+
+.card{
+    background:var(--card);
+    backdrop-filter:blur(20px);
+    border-radius:28px;
+    padding:25px;
+    margin-bottom:25px;
+    box-shadow:var(--shadow);
+    transition:0.3s;
+    border:1px solid rgba(255,255,255,0.4);
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card h2{
+    color:var(--primary);
+    margin-bottom:12px;
+}
+
+/* MOTIVATION */
+
+.motivation-card{
+    background:linear-gradient(
+    135deg,
+    rgba(255,211,105,0.3),
+    rgba(77,166,255,0.2)
+    );
+    padding:25px;
+    border-radius:28px;
+    text-align:center;
+    margin-bottom:25px;
+    box-shadow:var(--shadow);
+    animation:glow 2.5s infinite alternate;
+}
+
+#motivationText{
+    font-size:18px;
+    font-weight:500;
+}
+
+/* TODAY TARGET */
+
+.planner-form{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:15px;
+}
+
+.planner-form input{
+    flex:1;
+    min-width:200px;
+}
+
+input, textarea, select{
+    border:none;
+    outline:none;
+    padding:14px 16px;
+    border-radius:18px;
+    background:#fff;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    font-size:15px;
+}
+
+button{
+    border:none;
+    background:linear-gradient(
+    135deg,
+    var(--primary),
+    var(--blue)
+    );
+    color:white;
+    padding:14px 20px;
+    border-radius:18px;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.task-list{
+    margin-top:20px;
+}
+
+.task-card{
+    background:#fff;
+    padding:16px;
+    border-radius:20px;
+    margin-top:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    transition:0.3s;
+}
+
+.task-card:hover{
+    transform:scale(1.02);
+}
+
+/* SUBJECTS */
+
+.subjects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:22px;
+}
+
+.subject-card h2{
+    margin-bottom:18px;
+}
+
+.unit{
+    background:#fff;
+    border-radius:20px;
+    padding:18px;
+    margin-top:14px;
+    box-shadow:0 5px 14px rgba(0,0,0,0.07);
+}
+
+.unit-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.unit-title{
+    display:flex;
+    gap:10px;
+    align-items:center;
+}
+
+.checkbox{
+    width:20px;
+    height:20px;
+    accent-color:var(--primary);
+}
+
+.revision-box{
+    margin-top:15px;
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+}
+
+.revision-btn{
+    background:#ececec;
+    color:#777;
+    border-radius:15px;
+    padding:10px 14px;
+    cursor:not-allowed;
+    font-size:13px;
+}
+
+.revision-btn.active{
+    background:linear-gradient(
+    135deg,
+    #ffd369,
+    #4da6ff
+    );
+    color:#fff;
+    cursor:pointer;
+}
+
+.notes-box{
+    display:none;
+    margin-top:15px;
+}
+
+.notes-box textarea{
+    width:100%;
+    resize:none;
+    min-height:90px;
+}
+
+.language-part{
+    margin-top:20px;
+}
+
+textarea{
+    width:100%;
+    resize:none;
+}
+
+/* CONFIDENCE */
+
+#confidenceSlider{
+    width:100%;
+    margin-top:20px;
+    accent-color:var(--primary);
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    margin-top:35px;
+    padding:30px;
+    color:#666;
+}
+
+/* ANIMATIONS */
+
+@keyframes floatCard{
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+@keyframes glow{
+    from{
+        box-shadow:0 0 15px rgba(255,211,105,0.3);
+    }
+
+    to{
+        box-shadow:0 0 35px rgba(77,166,255,0.3);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:2rem;
+    }
+
+    .planner-form{
+        flex-direction:column;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+}
+.krishna-image{
+    width:180px;
+    height:180px;
+    object-fit:cover;
+    border-radius:50%;
+    margin-bottom:20px;
+    border:5px solid rgba(255,211,105,0.7);
+    box-shadow:
+    0 0 25px rgba(255,211,105,0.5),
+    0 0 50px rgba(77,166,255,0.3);
+    animation:floatKrishna 4s ease-in-out infinite;
+}
+
+@keyframes floatKrishna{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}

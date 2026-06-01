@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Krishna Study Planner ✨</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/yourkit.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div class="bg-blur"></div>
+
+    <header class="hero">
+
+        <div class="krishna-glow"></div>
+
+        <div class="hero-content">
+<img
+src="data:image/jpeg;base64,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"
+alt="Lord Krishna"
+class="krishna-image"
+>
+            <h1>
+                🦚 Krishna Study Planner
+            </h1>
+
+            <p class="hero-quote">
+                “You have the right to work hard, not to worry about results.” ✨
+            </p>
+
+            <p class="hero-subtext">
+                Krishna sees your effort, not perfection 🌸
+            </p>
+
+            <div class="progress-section">
+
+                <h3>Overall Preparation</h3>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+
+                <p id="progressText">
+                    0% Completed
+                </p>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <main class="container">
+
+        <!-- MOTIVATION CARD -->
+
+        <section class="motivation-card">
+
+            <h2>✨ Daily Divine Motivation</h2>
+
+            <p id="motivationText">
+                Even small effort counts. Keep going 💙
+            </p>
+
+        </section>
+
+
+
+        <!-- TODAY STUDY SECTION -->
+
+        <section class="today-dashboard card">
+
+            <div class="section-heading">
+                <h2>🎯 Today's Study Target</h2>
+                <p>Plan today beautifully and finish peacefully.</p>
+            </div>
+
+            <div class="planner-form">
+
+                <input 
+                    type="text"
+                    id="taskInput"
+                    placeholder="What will you study today?"
+                >
+
+                <input 
+                    type="time"
+                    id="taskTime"
+                >
+
+                <button id="addTaskBtn">
+                    Add Study Task
+                </button>
+
+            </div>
+
+            <div id="taskList" class="task-list">
+
+            </div>
+
+        </section>
+
+
+        <!-- CONFIDENCE TRACKER -->
+
+        <section class="confidence card">
+
+            <h2>💫 Confidence Before Exam</h2>
+
+            <p>
+                How prepared do you feel today?
+            </p>
+
+            <input 
+                type="range"
+                min="1"
+                max="10"
+                value="5"
+                id="confidenceSlider"
+            >
+
+            <h3 id="confidenceText">
+                Confidence: 5 / 10
+            </h3>
+
+        </section>
+
+
+        <!-- SUBJECTS -->
+
+        <section class="subjects-grid">
+
+            <!-- SOFTWARE ENGINEERING -->
+
+            <div class="subject-card card">
+
+                <h2>💻 Software Engineering</h2>
+
+                <div id="software-units"></div>
+
+            </div>
+
+
+
+            <!-- AI -->
+
+            <div class="subject-card card">
+
+                <h2>🤖 Artificial Intelligence 1</h2>
+
+                <div id="ai-units"></div>
+
+            </div>
+
+
+
+            <!-- PYTHON -->
+
+            <div class="subject-card card">
+
+                <h2>🐍 Python Programming</h2>
+
+                <div id="python-units"></div>
+
+            </div>
+
+
+
+            <!-- CLOUD -->
+
+            <div class="subject-card card">
+
+                <h2>☁ Cloud Computing</h2>
+
+                <div id="cloud-units"></div>
+
+            </div>
+
+
+
+            <!-- ENGLISH -->
+
+            <div class="subject-card card">
+
+                <h2>📖 English</h2>
+
+                <div class="language-part">
+
+                    <h3>Lesson Part</h3>
+
+                    <div id="english-lesson"></div>
+
+                </div>
+
+                <div class="language-part">
+
+                    <h3>Grammar Part</h3>
+
+                    <div id="english-grammar"></div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- HINDI -->
+
+            <div class="subject-card card">
+
+                <h2>🪔 Hindi</h2>
+
+                <div class="language-part">
+
+                    <h3>Lesson Part</h3>
+
+                    <div id="hindi-lesson"></div>
+
+                </div>
+
+                <div class="language-part">
+
+                    <h3>Grammar Part</h3>
+
+                    <div id="hindi-grammar"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PREPARATION FEEL -->
+
+        <section class="reflection-card card">
+
+            <h2>🌸 Before Sleeping Reflection</h2>
+
+            <textarea
+                id="reflection"
+                placeholder="How did today's study go? What should tomorrow's focus be?"
+            ></textarea>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <h2>
+                🌼 Keep Going, Sheethu 🌼
+            </h2>
+
+            <p>
+                Your exams are temporary. Your growth stays forever ✨
+            </p>
+
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
